@@ -140,6 +140,7 @@ Interactive API documentation is available at `http://127.0.0.1:8000/docs`.
 To protect intellectual property ahead of peer-reviewed publication, **<u>pretrained `.pt` model checkpoints, training pipelines, and curated datasets are intentionally excluded</u>** from this public repository. All inference modules, preprocessing pipelines, API endpoints, and unit tests initialize cleanly in *demo mode* so reviewers and engineers can inspect and execute the codebase without external weight files.
 
 ## ⚠️ Disclaimer
+OUR FINAL YEAR PROJECT
 
 > **<u>IMPORTANT MEDICAL & ACADEMIC NOTICE:</u>**  
 > **Heimdall** is developed strictly as an **academic research and software engineering prototype** for computer-aided tuberculosis screening workflows. It is **<u>NOT a certified or regulatory-approved medical device</u>** and must **<u>NOT</u>** be used to make autonomous clinical diagnoses, treatment decisions, or patient triage determinations. All probabilistic outputs are intended solely for *research demonstration and decision-support evaluation* and must be confirmed through standard microbiological and clinical diagnostic protocols by qualified healthcare professionals.
