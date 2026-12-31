@@ -145,8 +145,10 @@ OUR FINAL YEAR PROJECT
 > **<u>IMPORTANT MEDICAL & ACADEMIC NOTICE:</u>**  
 > **Heimdall** is developed strictly as an **academic research and software engineering prototype** for computer-aided tuberculosis screening workflows. It is **<u>NOT a certified or regulatory-approved medical device</u>** and must **<u>NOT</u>** be used to make autonomous clinical diagnoses, treatment decisions, or patient triage determinations. All probabilistic outputs are intended solely for *research demonstration and decision-support evaluation* and must be confirmed through standard microbiological and clinical diagnostic protocols by qualified healthcare professionals.
 
+
 ---
 
+
 <p align="center">
-  <b>❤️ Made with love by Jatin & Khyati ❤️</b>
+  <b>❤️ Made with love by Jatin, Kyati & Arjun ❤️</b>
 </p>
